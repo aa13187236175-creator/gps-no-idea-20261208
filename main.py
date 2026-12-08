@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
 """Entry for make.fun's "The GPS Has No Idea Where You Are" bounty.
 
-The job here is tiny on purpose: hand over one funny line, spoken as if
-by a satellite-navigation voice that has just realised it is as lost as
-the driver. Running this script drops that single line into the file the
-judges read, ``entry.txt`` under the output folder, keeping it inside the
-competition's 1-to-200-character gate.
+One joke, spoken in the calm, helpful voice of a sat-nav that has just
+realised it is every bit as lost as the driver. The humour comes from the
+machine's cheerful confidence colliding with the admission that it has
+no idea where "here" actually is. Running this script writes that single
+line to ``entry.txt`` under the output folder, inside the competition's
+1-to-200-character gate.
 """
 
 import os
 import sys
 
-# The one-liner itself: the GPS stops pretending it knows the way and
-# admits it has been improvising since the missed exit three turns ago.
+# The one-liner itself: the GPS proudly announces it knows exactly where
+# we are, then immediately confesses it has no idea where that is, and
+# carries on giving directions anyway.
 LINE = (
-    "In 400 metres, turn left -- or don't. I'm only a voice in a box, "
-    "and we've been going in circles since Tuesday."
+    "Good news: I know exactly where we are. Bad news: I have no idea "
+    "where that is. In 200 metres, turn left and hope."
 )
 
 
