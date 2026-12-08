@@ -14,10 +14,11 @@ import sys
 
 # The one-liner itself: the GPS proudly announces it knows exactly where
 # we are, then immediately confesses it has no idea where that is, and
-# carries on giving directions anyway.
+# carries on giving directions anyway — now with a straight face, as if
+# the detour was the plan all along.
 LINE = (
     "Good news: I know exactly where we are. Bad news: I have no idea "
-    "where that is. In 200 metres, turn left and hope."
+    "where that is. In 200 metres, turn left and pretend we meant to come here."
 )
 
 
